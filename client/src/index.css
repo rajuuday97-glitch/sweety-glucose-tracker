@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+p {
+  color: #64748b;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #14b8a6;
+  outline-offset: 1px;
+}
