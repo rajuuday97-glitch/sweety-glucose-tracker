@@ -95,6 +95,12 @@ cd server
 node seed.js
 node --test api.test.js
 ```
+## Notes
+
+- Glucose readings are limited to four predefined
+  time slots per day.
+- Future improvements include Docker support,
+  additional automated tests and deployment.
 
 Local test results: 8 passed, 0 failed.
 
