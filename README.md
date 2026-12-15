@@ -35,8 +35,12 @@ managing and monitoring personal glucose readings.
 
 ## Backend Setup
 
-Create a PostgreSQL database named sweety_db
-and initialize the required database tables.
+Create a PostgreSQL database named sweety_db.
+
+Open pgAdmin Query Tool, select the sweety_db
+database, and execute the SQL script provided
+in server/schema.sql to initialize the required
+tables, constraints and indexes.
 
 Create a server/.env file with:
 
