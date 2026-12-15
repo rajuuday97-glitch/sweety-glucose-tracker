@@ -217,8 +217,8 @@ export default function App() {
 
           <form className="reading-form" onSubmit={saveReading}>
             <label>Glucose Level (mg/dL)
-              <input type="number" min="0.01" max="9999.99"
-                step="0.01" required value={form.glucose_level}
+              <input type="number" min="40" max="600"
+                step="1" required value={form.glucose_level}
                 onChange={e => setForm({
                   ...form, glucose_level: e.target.value
                 })} />
@@ -231,14 +231,9 @@ export default function App() {
                 })}>
                 {[
                   "Morning (fasting)",
-                  "Before breakfast",
                   "After breakfast",
-                  "Before lunch",
                   "After lunch",
-                  "Before dinner",
-                  "After dinner",
-                  "Bedtime",
-                  "Random"
+                  "After dinner"
                 ].map(type => (
                   <option key={type}>{type}</option>
                 ))}
